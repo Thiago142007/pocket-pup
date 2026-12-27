@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cream_bg">#FFF7EC</color>
+    <color name="oat_surface">#F5E7D6</color>
+    <color name="espresso_ink">#2B1B17</color>
+    <color name="muted_cocoa">#7A5C4B</color>
+    <color name="cocoa_primary">#6B4128</color>
+    <color name="cocoa_dark">#4A2721</color>
+    <color name="honey_gold">#F0B05C</color>
+    <color name="blush_rose">#EC6F78</color>
+    <color name="sky_highlight">#68B5EE</color>
+    <color name="sage_energy">#6EAD7C</color>
+    <color name="card_white">#FCF8F2</color>
+    <color name="border_warm">#DFCBB6</color>
+    <color name="launcher_bg">#FDF1E0</color>
+</resources>

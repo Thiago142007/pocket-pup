@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pocket Pup</string>
+    <string name="widget_name">Pocket Pup Home</string>
+    <string name="default_pet_name">Mochi</string>
+    <string name="notif_channel_name">Screen Pet Companion</string>
+    <string name="notif_channel_desc">Keeps your little furry wandering softly over your screen</string>
+    <string name="btn_bring_screen">Bring to Screen</string>
+    <string name="btn_hide_screen">Hide from Screen</string>
+</resources>
